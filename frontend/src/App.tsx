@@ -25,7 +25,7 @@ function Gate() {
     <main className="gate">
       <section className="gate-copy">
         <div className="brand"><span className="mark" /> IdentityGate</div>
-        <p className="env">Northstar Digital · local demonstration</p>
+        <p className="env">Northstar Digital</p>
         <h1>Who has access, how they got it, and whether it still holds.</h1>
         <p className="muted">Sign in through Keycloak. IdentityGate keeps governance state. Keycloak remains the authority for authentication.</p>
         <p><a className="primary" href="/api/v1/auth/login">Sign in with Northstar</a></p>
